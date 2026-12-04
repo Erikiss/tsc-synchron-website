@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//TSC Synchron Chemnitz//Website-Termine//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:TSC Synchron – Erstes Training 2027
+X-WR-TIMEZONE:Europe/Berlin
+BEGIN:VEVENT
+UID:2027-01-08-erstes-training@tsc-synchron.com
+DTSTAMP:20261204T160823Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+TRANSP:TRANSPARENT
+SUMMARY:Erstes Training 2027 · TSC Synchron
+LOCATION:Festsaal Klinikum Chemnitz\, Haus 12\, Dresdner Straße 178\, 0913
+ 1 Chemnitz
+DESCRIPTION:Training – Tanzsportclub Synchron Chemnitz e.V.\nStart ins Ju
+ biläumsjahr.\nTrainingszeiten: https://www.tsc-synchron.de/training/\nFre
+ itagstermin. Termine der Donnerstagsgruppen (Kindertanz\, Latein) bitte au
+ f der Website prüfen.\nAktuelle Termine: https://www.tsc-synchron.de/term
+ ine/
+STATUS:CONFIRMED
+URL:https://www.tsc-synchron.de/termine/
+END:VEVENT
+END:VCALENDAR

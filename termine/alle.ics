@@ -1,0 +1,88 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//TSC Synchron Chemnitz//Website-Termine//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:TSC Synchron – Termine
+X-WR-TIMEZONE:Europe/Berlin
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2026-12-04-tanzparty@tsc-synchron.com
+DTSTAMP:20261204T160823Z
+DTSTART;TZID=Europe/Berlin:20261204T190000
+DTEND;TZID=Europe/Berlin:20261204T220000
+SUMMARY:Tanzparty im Festsaal · TSC Synchron
+LOCATION:Festsaal Klinikum Chemnitz\, Haus 12\, Dresdner Straße 178\, 0913
+ 1 Chemnitz
+DESCRIPTION:Tanzparty – Tanzsportclub Synchron Chemnitz e.V.\nHobbytanzgr
+ uppe zum Schnuppern: Standard und Latein in gemütlicher Runde.\nEintritt 
+ frei – wir freuen uns über eine Spende.\nAktuelle Termine: https://www.
+ tsc-synchron.de/termine/
+STATUS:CONFIRMED
+URL:https://www.tsc-synchron.de/termine/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-18-letztes-training@tsc-synchron.com
+DTSTAMP:20261204T160823Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+TRANSP:TRANSPARENT
+SUMMARY:Letztes Training 2026 · TSC Synchron
+LOCATION:Festsaal Klinikum Chemnitz\, Haus 12\, Dresdner Straße 178\, 0913
+ 1 Chemnitz
+DESCRIPTION:Training – Tanzsportclub Synchron Chemnitz e.V.\nDanach Winte
+ rpause – weiter geht es am Fr\, 08.01.2027.\nTrainingszeiten: https://ww
+ w.tsc-synchron.de/training/\nFreitagstermin. Termine der Donnerstagsgruppe
+ n (Kindertanz\, Latein) bitte auf der Website prüfen.\nAktuelle Termine: 
+ https://www.tsc-synchron.de/termine/
+STATUS:CONFIRMED
+URL:https://www.tsc-synchron.de/termine/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-08-erstes-training@tsc-synchron.com
+DTSTAMP:20261204T160823Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+TRANSP:TRANSPARENT
+SUMMARY:Erstes Training 2027 · TSC Synchron
+LOCATION:Festsaal Klinikum Chemnitz\, Haus 12\, Dresdner Straße 178\, 0913
+ 1 Chemnitz
+DESCRIPTION:Training – Tanzsportclub Synchron Chemnitz e.V.\nStart ins Ju
+ biläumsjahr.\nTrainingszeiten: https://www.tsc-synchron.de/training/\nFre
+ itagstermin. Termine der Donnerstagsgruppen (Kindertanz\, Latein) bitte au
+ f der Website prüfen.\nAktuelle Termine: https://www.tsc-synchron.de/term
+ ine/
+STATUS:CONFIRMED
+URL:https://www.tsc-synchron.de/termine/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-22-tanzparty@tsc-synchron.com
+DTSTAMP:20261204T160823Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+TRANSP:TRANSPARENT
+SUMMARY:Tanzparty · TSC Synchron
+DESCRIPTION:Tanzparty – Tanzsportclub Synchron Chemnitz e.V.\nUhrzeit und
+  Ort stehen noch nicht fest.\nAngaben noch in Klärung – bitte kurz vorh
+ er auf der Website prüfen.\nAktuelle Termine: https://www.tsc-synchron.de
+ /termine/
+STATUS:TENTATIVE
+URL:https://www.tsc-synchron.de/termine/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//TSC Synchron Chemnitz//Website-Termine//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:TSC Synchron – Letztes Training 2026
+X-WR-TIMEZONE:Europe/Berlin
+BEGIN:VEVENT
+UID:2026-12-18-letztes-training@tsc-synchron.com
+DTSTAMP:20261204T160823Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+TRANSP:TRANSPARENT
+SUMMARY:Letztes Training 2026 · TSC Synchron
+LOCATION:Festsaal Klinikum Chemnitz\, Haus 12\, Dresdner Straße 178\, 0913
+ 1 Chemnitz
+DESCRIPTION:Training – Tanzsportclub Synchron Chemnitz e.V.\nDanach Winte
+ rpause – weiter geht es am Fr\, 08.01.2027.\nTrainingszeiten: https://ww
+ w.tsc-synchron.de/training/\nFreitagstermin. Termine der Donnerstagsgruppe
+ n (Kindertanz\, Latein) bitte auf der Website prüfen.\nAktuelle Termine: 
+ https://www.tsc-synchron.de/termine/
+STATUS:CONFIRMED
+URL:https://www.tsc-synchron.de/termine/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//TSC Synchron Chemnitz//Website-Termine//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:TSC Synchron – Tanzparty
+X-WR-TIMEZONE:Europe/Berlin
+BEGIN:VEVENT
+UID:2027-01-22-tanzparty@tsc-synchron.com
+DTSTAMP:20261204T160823Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+TRANSP:TRANSPARENT
+SUMMARY:Tanzparty · TSC Synchron
+DESCRIPTION:Tanzparty – Tanzsportclub Synchron Chemnitz e.V.\nUhrzeit und
+  Ort stehen noch nicht fest.\nAngaben noch in Klärung – bitte kurz vorh
+ er auf der Website prüfen.\nAktuelle Termine: https://www.tsc-synchron.de
+ /termine/
+STATUS:TENTATIVE
+URL:https://www.tsc-synchron.de/termine/
+END:VEVENT
+END:VCALENDAR
