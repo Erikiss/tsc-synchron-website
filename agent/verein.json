@@ -1,0 +1,292 @@
+{
+ "_info": "Öffentliche Vereinsauskunft des TSC Synchron Chemnitz e.V. für Chat-Agenten. Maßgeblich ist die Website; bei Fragen, die hier nicht beantwortet sind, auf die Kontaktseite verweisen.",
+ "schema": 1,
+ "stand": "2026-12-09",
+ "entwurf": false,
+ "verein": {
+  "name": "Tanzsportclub Synchron Chemnitz e.V.",
+  "gruendung": 1967,
+  "email": "info@tsc-synchron.com",
+  "website": "https://www.tsc-synchron.de/",
+  "kontakt": "https://www.tsc-synchron.de/kontakt/",
+  "mitglied_werden": "https://www.tsc-synchron.de/mitglied-werden/"
+ },
+ "ort": {
+  "name": "Festsaal Klinikum Chemnitz",
+  "zusatz": "Haus 12",
+  "anschrift": "Dresdner Straße 178, 09131 Chemnitz",
+  "seite": "https://www.tsc-synchron.de/training/"
+ },
+ "training": {
+  "trainer": "Dr. Gunnar Lippmann",
+  "tage": [
+   {
+    "tag": "Donnerstag",
+    "zeiten": [
+     {
+      "von": "16:45",
+      "bis": "17:45",
+      "gruppe": "Kindertanz",
+      "zielgruppe": "Kinder ab 6 Jahren"
+     },
+     {
+      "von": "18:30",
+      "bis": "20:00",
+      "gruppe": "Latein",
+      "zielgruppe": "Turnierpaare"
+     }
+    ]
+   },
+   {
+    "tag": "Freitag",
+    "zeiten": [
+     {
+      "von": "18:00",
+      "bis": "20:00",
+      "gruppe": "Standard",
+      "zielgruppe": "Turnierpaare"
+     },
+     {
+      "von": "20:15",
+      "bis": "22:00",
+      "gruppe": "Hobbygruppe",
+      "zielgruppe": "Standard & Latein, ohne Vorkenntnisse"
+     }
+    ]
+   }
+  ],
+  "seite": "https://www.tsc-synchron.de/training/"
+ },
+ "angebote": [
+  {
+   "id": "kindertanz",
+   "name": "Kindertanz",
+   "status": "regulär",
+   "zielgruppe": "Kinder ab 6 Jahren",
+   "text": "Spielerisch tanzen lernen: Koordination, Kreativität und Körpergefühl werden gefördert – und das Selbstbewusstsein wächst mit.",
+   "zeiten": [
+    {
+     "tag": "Donnerstag",
+     "von": "16:45",
+     "bis": "17:45"
+    }
+   ]
+  },
+  {
+   "id": "hobbytanz",
+   "name": "Hobbytanz",
+   "status": "regulär",
+   "zielgruppe": "Mit oder ohne Vorkenntnisse",
+   "text": "In angenehmer Atmosphäre Schritte festigen, auffrischen oder neu lernen. Alles kann, nichts muss – der Einstieg ist jederzeit möglich.",
+   "zeiten": [
+    {
+     "tag": "Freitag",
+     "von": "20:15",
+     "bis": "22:00"
+    }
+   ]
+  },
+  {
+   "id": "turniertanz",
+   "name": "Turniertanz",
+   "status": "regulär",
+   "zielgruppe": "Turnierpaare Standard und Latein",
+   "text": "Training für Turnierpaare in Standard und Latein – bei Dr. Gunnar Lippmann, Verbandstrainer Standard im Landestanzsportverband Sachsen.",
+   "zeiten": [
+    {
+     "tag": "Donnerstag",
+     "von": "18:30",
+     "bis": "20:00"
+    },
+    {
+     "tag": "Freitag",
+     "von": "18:00",
+     "bis": "20:00"
+    }
+   ]
+  },
+  {
+   "id": "seniorentanz",
+   "name": "Seniorentanz",
+   "status": "auf Anfrage",
+   "zielgruppe": "Seniorinnen und Senioren",
+   "text": "Gemeinsam in Bewegung bleiben: Tanzen stärkt Muskeln, Gelenke und Beweglichkeit, fördert die Koordination und fordert das Gedächtnis – ohne Leistungsdruck.",
+   "zeiten": []
+  },
+  {
+   "id": "tanzen-mit-handicap",
+   "name": "Tanzen mit Handicap",
+   "status": "auf Anfrage",
+   "zielgruppe": "Menschen mit Erkrankungen oder Einschränkungen und ihre Tanzpartnerinnen und Tanzpartner",
+   "text": "Tanzen trotz oder gerade bei Parkinson, Schlaganfall, MS oder Diabetes – angepasst an Ihre Möglichkeiten und offen für Ihre Tanzpartnerin oder Ihren Tanzpartner.",
+   "zeiten": []
+  },
+  {
+   "id": "rollstuhltanz",
+   "name": "Rollstuhltanz",
+   "status": "auf Anfrage",
+   "zielgruppe": "Tänzerinnen und Tänzer im Rollstuhl und ihre Partnerinnen und Partner",
+   "text": "Unser Trainer Dr. Gunnar Lippmann ist seit vielen Jahren auch Trainer für Rollstuhltanz.",
+   "zeiten": []
+  }
+ ],
+ "termine": [
+  {
+   "id": "2026-12-18-letztes-training",
+   "datum": "2026-12-18",
+   "art": "training",
+   "titel": "Letztes Training 2026",
+   "uhrzeit": null,
+   "ort": "Festsaal Klinikum Chemnitz, Haus 12",
+   "status": "bestätigt",
+   "hinweis": "Danach Winterpause – weiter geht es am Fr, 08.01.2027.",
+   "kalender": "https://www.tsc-synchron.de/termine/2026-12-18-letztes-training.ics"
+  },
+  {
+   "id": "2027-01-08-erstes-training",
+   "datum": "2027-01-08",
+   "art": "training",
+   "titel": "Erstes Training 2027",
+   "uhrzeit": null,
+   "ort": "Festsaal Klinikum Chemnitz, Haus 12",
+   "status": "bestätigt",
+   "hinweis": "Start ins Jubiläumsjahr.",
+   "kalender": "https://www.tsc-synchron.de/termine/2027-01-08-erstes-training.ics"
+  },
+  {
+   "id": "2027-01-22-tanzparty",
+   "datum": "2027-01-22",
+   "art": "party",
+   "titel": "Tanzparty",
+   "uhrzeit": null,
+   "ort": null,
+   "status": "in Klärung",
+   "hinweis": "Uhrzeit und Ort stehen noch nicht fest.",
+   "kalender": "https://www.tsc-synchron.de/termine/2027-01-22-tanzparty.ics"
+  }
+ ],
+ "termine_seite": "https://www.tsc-synchron.de/termine/",
+ "tanzpuls": {
+  "stand": "2026-12-09",
+  "art": "ki",
+  "schlagzeile": "Deutscher Meistertitel Standard geht nach Dresden, WM-Titel in Salou vergeben",
+  "meldungen": [
+   {
+    "text": "Bei der Deutschen Meisterschaft der Hauptgruppe S Standard am 31.10.2026 in Wetzlar siegten Yahor Boldysh / Irina Averina vom TSC Excelsior Dresden. Damit geht der Titel nach Sachsen.",
+    "links": [
+     "https://www.tanzsport.de/files/tanzsport/ergebnisse/2026/dm_hgrsstd/index.htm"
+    ]
+   },
+   {
+    "text": "In Nürnberg wurden am 07.11.2026 die Deutschen Meister der Formationen ermittelt: In Latein gewann Grün-Gold-Club Bremen A, in Standard der Braunschweiger TSC A.",
+    "links": [
+     "https://www.tanzsport.de/files/tanzsport/ergebnisse/2026/dm_formlat/index.htm",
+     "https://www.tanzsport.de/files/tanzsport/ergebnisse/2026/dm_formstd/index.htm"
+    ]
+   },
+   {
+    "text": "Bei der WDSF-Weltmeisterschaft Latein Senioren III in Salou (Spanien) mit 89 Paaren aus 19 Ländern siegten Anatoliy Shvarts und Tatiana Keegan aus den USA. Sie gewannen im Finale jeden Tanz.",
+    "links": [
+     "https://www.worlddancesport.org/News/2026-wdsf-world-championships-salou-minsk-recap-3983"
+    ]
+   }
+  ],
+  "seite": "https://www.tsc-synchron.de/tanzwelt/#puls"
+ },
+ "ergebnisse": {
+  "stand": "2026-12-09",
+  "dtv": [
+   {
+    "datum": "2026-11-07",
+    "titel": "Deutsche Meisterschaft Formationen Latein",
+    "ort": "Nürnberg",
+    "sieger": {
+     "name": "Grün-Gold-Club Bremen A",
+     "verein": ""
+    },
+    "url": "https://www.tanzsport.de/files/tanzsport/ergebnisse/2026/dm_formlat/index.htm"
+   },
+   {
+    "datum": "2026-11-07",
+    "titel": "Deutsche Meisterschaft Formationen Standard",
+    "ort": "Nürnberg",
+    "sieger": {
+     "name": "Braunschweiger TSC A",
+     "verein": ""
+    },
+    "url": "https://www.tanzsport.de/files/tanzsport/ergebnisse/2026/dm_formstd/index.htm"
+   },
+   {
+    "datum": "2026-11-01",
+    "titel": "Deutsche Meisterschaft Jugend A Standard",
+    "ort": "Wetzlar",
+    "sieger": null,
+    "url": "https://www.tanzsport.de/files/tanzsport/ergebnisse/2026/dm_jugastd/index.htm"
+   },
+   {
+    "datum": "2026-11-01",
+    "titel": "Deutsche Meisterschaft Junioren I B Standard",
+    "ort": "Wetzlar",
+    "sieger": null,
+    "url": "https://www.tanzsport.de/files/tanzsport/ergebnisse/2026/dm_jun1bstd/index.htm"
+   },
+   {
+    "datum": "2026-11-01",
+    "titel": "Deutsche Meisterschaft Kinder I/II Standard",
+    "ort": "Wetzlar",
+    "sieger": null,
+    "url": "https://www.tanzsport.de/files/tanzsport/ergebnisse/2026/dm_kincstd/index.htm"
+   },
+   {
+    "datum": "2026-11-01",
+    "titel": "Deutsche Meisterschaft Senioren I S Standard",
+    "ort": "Wetzlar",
+    "sieger": {
+     "name": "Christian Platz / Anja Platz",
+     "verein": "TSC Nordlicht Rostock"
+    },
+    "url": "https://www.tanzsport.de/files/tanzsport/ergebnisse/2026/dm_sen1sstd/index.htm"
+   },
+   {
+    "datum": "2026-10-31",
+    "titel": "Deutsche Meisterschaft Hauptgruppe S Standard",
+    "ort": "Wetzlar",
+    "sieger": {
+     "name": "Yahor Boldysh / Irina Averina",
+     "verein": "TSC Excelsior Dresden"
+    },
+    "url": "https://www.tanzsport.de/files/tanzsport/ergebnisse/2026/dm_hgrsstd/index.htm"
+   },
+   {
+    "datum": "2026-10-31",
+    "titel": "Deutsche Meisterschaft Junioren II B Standard",
+    "ort": "Wetzlar",
+    "sieger": null,
+    "url": "https://www.tanzsport.de/files/tanzsport/ergebnisse/2026/dm_jun2bstd/index.htm"
+   }
+  ],
+  "wdsf": [
+   {
+    "datum": "2026-12-07",
+    "titel": "From the Spanish Coast to the Belarusian Capital: Salou and Minsk hosting WDSF World Championships",
+    "url": "https://www.worlddancesport.org/News/2026-wdsf-world-championships-salou-minsk-recap-3983"
+   },
+   {
+    "datum": "2026-12-01",
+    "titel": "Two Historic Cities, One Global Stage: World Championships in Sarajevo and Guadalajara",
+    "url": "https://www.worlddancesport.org/News/two-historic-cities-world-championships-sarajevo-guadalajara-3977"
+   },
+   {
+    "datum": "2026-11-23",
+    "titel": "Curtain Falls in Calvià: Charles-Guillaume Schmitt and Elena Salikhova Claim PD Latin World Crown on a Thrilling Sunday Finale",
+    "url": "https://www.worlddancesport.org/News/schmitt-salikhova-win-wdsf-pd-latin-world-championship-calvia-2026-3972"
+   },
+   {
+    "datum": "2026-11-22",
+    "titel": "Historic Triumph in Calvià: Guillem Pascual and Illes-Diandra Aniella Crowned World Champions on Home Soil",
+    "url": "https://www.worlddancesport.org/News/pascual-illes-win-wdsf-world-championship-latin-adult-calvia-2026-3971"
+   }
+  ],
+  "seite": "https://www.tsc-synchron.de/tanzwelt/#ergebnisse"
+ }
+}
