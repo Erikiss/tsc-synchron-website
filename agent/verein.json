@@ -140,7 +140,8 @@
    "ort": "Festsaal Klinikum Chemnitz, Haus 12",
    "status": "bestätigt",
    "hinweis": "Danach Winterpause – weiter geht es am Fr, 08.01.2027.",
-   "kalender": "https://www.tsc-synchron.de/termine/2026-12-18-letztes-training.ics"
+   "kalender": "https://www.tsc-synchron.de/termine/2026-12-18-letztes-training.ics",
+   "google": "https://www.tsc-synchron.de/termine/google/2026-12-18-letztes-training/"
   },
   {
    "id": "2027-01-08-erstes-training",
@@ -151,7 +152,8 @@
    "ort": "Festsaal Klinikum Chemnitz, Haus 12",
    "status": "bestätigt",
    "hinweis": "Start ins Jubiläumsjahr.",
-   "kalender": "https://www.tsc-synchron.de/termine/2027-01-08-erstes-training.ics"
+   "kalender": "https://www.tsc-synchron.de/termine/2027-01-08-erstes-training.ics",
+   "google": "https://www.tsc-synchron.de/termine/google/2027-01-08-erstes-training/"
   },
   {
    "id": "2027-01-22-tanzparty",
@@ -162,29 +164,36 @@
    "ort": null,
    "status": "in Klärung",
    "hinweis": "Uhrzeit und Ort stehen noch nicht fest.",
-   "kalender": "https://www.tsc-synchron.de/termine/2027-01-22-tanzparty.ics"
+   "kalender": "https://www.tsc-synchron.de/termine/2027-01-22-tanzparty.ics",
+   "google": "https://www.tsc-synchron.de/termine/google/2027-01-22-tanzparty/"
   }
  ],
  "termine_seite": "https://www.tsc-synchron.de/termine/",
+ "kalender_abo": {
+  "seite": "https://www.tsc-synchron.de/termine/#kalender",
+  "ics": "https://www.tsc-synchron.de/termine/abo.ics",
+  "google": "https://calendar.google.com/calendar/render?cid=webcal%3A%2F%2Fwww.tsc-synchron.de%2Ftermine%2Fabo.ics",
+  "outlook": "https://outlook.live.com/calendar/0/addfromweb?url=https%3A%2F%2Fwww.tsc-synchron.de%2Ftermine%2Fabo.ics&name=TSC%20Synchron%20Chemnitz%20%E2%80%93%20Termine"
+ },
  "tanzpuls": {
   "stand": "2026-12-10",
   "art": "ki",
-  "schlagzeile": "Dresdner Paar holt DM-Titel in Standard, WM-Titel Latein Senioren III vergeben",
+  "schlagzeile": "Dresdner Paar holt DM-Titel Standard, Weltmeister Senioren III Latein gekürt",
   "meldungen": [
    {
-    "text": "Yahor Boldysh und Irina Averina vom TSC Excelsior Dresden haben am 31.10.2026 in Wetzlar die Deutsche Meisterschaft der Hauptgruppe S Standard gewonnen. Damit geht der Titel nach Sachsen.",
+    "text": "Yahor Boldysh und Irina Averina vom TSC Excelsior Dresden haben am 31.10.2026 in Wetzlar die Deutsche Meisterschaft der Hauptgruppe S Standard gewonnen.",
     "links": [
      "https://www.tanzsport.de/files/tanzsport/ergebnisse/2026/dm_hgrsstd/index.htm"
     ]
    },
    {
-    "text": "Bei der WDSF-Weltmeisterschaft Latein Senioren III in Salou (Spanien) mit 89 Paaren aus 19 Ländern siegten Anatoliy Shvarts und Tatiana Keegan aus den USA. Sie gewannen im Finale jeden Tanz.",
+    "text": "Bei der WDSF-Weltmeisterschaft Latein Senioren III im spanischen Salou siegten Anatoliy Shvarts und Tatiana Keegan aus den USA. Im Finale gewannen sie jeden Tanz, am Start waren 89 Paare aus 19 Ländern.",
     "links": [
      "https://www.worlddancesport.org/News/2026-wdsf-world-championships-salou-minsk-recap-3983"
     ]
    },
    {
-    "text": "Bei den Deutschen Meisterschaften der Formationen am 07.11.2026 in Nürnberg gewann der Grün-Gold-Club Bremen A in Latein und der Braunschweiger TSC A in Standard.",
+    "text": "Die Deutschen Meisterschaften der Formationen am 07.11.2026 in Nürnberg gewannen in Latein das A-Team des Grün-Gold-Club Bremen und in Standard das A-Team des Braunschweiger TSC.",
     "links": [
      "https://www.tanzsport.de/files/tanzsport/ergebnisse/2026/dm_formlat/index.htm",
      "https://www.tanzsport.de/files/tanzsport/ergebnisse/2026/dm_formstd/index.htm"
