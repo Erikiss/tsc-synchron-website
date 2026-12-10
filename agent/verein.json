@@ -178,25 +178,25 @@
  "tanzpuls": {
   "stand": "2026-12-10",
   "art": "ki",
-  "schlagzeile": "Dresdner Paar holt DM-Titel Standard, Weltmeister Senioren III Latein gekürt",
+  "schlagzeile": "Deutscher Meistertitel Hauptgruppe S Standard geht nach Dresden",
   "meldungen": [
    {
-    "text": "Yahor Boldysh und Irina Averina vom TSC Excelsior Dresden haben am 31.10.2026 in Wetzlar die Deutsche Meisterschaft der Hauptgruppe S Standard gewonnen.",
+    "text": "Bei der Deutschen Meisterschaft der Hauptgruppe S Standard am 31.10.2026 in Wetzlar siegten Yahor Boldysh und Irina Averina vom TSC Excelsior Dresden. Damit geht der Titel nach Sachsen.",
     "links": [
      "https://www.tanzsport.de/files/tanzsport/ergebnisse/2026/dm_hgrsstd/index.htm"
     ]
    },
    {
-    "text": "Bei der WDSF-Weltmeisterschaft Latein Senioren III im spanischen Salou siegten Anatoliy Shvarts und Tatiana Keegan aus den USA. Im Finale gewannen sie jeden Tanz, am Start waren 89 Paare aus 19 Ländern.",
-    "links": [
-     "https://www.worlddancesport.org/News/2026-wdsf-world-championships-salou-minsk-recap-3983"
-    ]
-   },
-   {
-    "text": "Die Deutschen Meisterschaften der Formationen am 07.11.2026 in Nürnberg gewannen in Latein das A-Team des Grün-Gold-Club Bremen und in Standard das A-Team des Braunschweiger TSC.",
+    "text": "Am 07.11.2026 wurden in Nürnberg die Deutschen Meister der Formationen ermittelt: In Latein gewann Grün-Gold-Club Bremen A, in Standard der Braunschweiger TSC A.",
     "links": [
      "https://www.tanzsport.de/files/tanzsport/ergebnisse/2026/dm_formlat/index.htm",
      "https://www.tanzsport.de/files/tanzsport/ergebnisse/2026/dm_formstd/index.htm"
+    ]
+   },
+   {
+    "text": "Bei der WDSF-Weltmeisterschaft Latein Senioren III in Salou (Spanien) mit 89 Paaren aus 19 Ländern wurden Anatoliy Shvarts und Tatiana Keegan aus den USA Weltmeister. Sie gewannen im Finale jeden Tanz.",
+    "links": [
+     "https://www.worlddancesport.org/News/2026-wdsf-world-championships-salou-minsk-recap-3983"
     ]
    }
   ],
