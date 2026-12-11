@@ -1,7 +1,7 @@
 {
  "_info": "Öffentliche Vereinsauskunft des TSC Synchron Chemnitz e.V. für Chat-Agenten. Maßgeblich ist die Website; bei Fragen, die hier nicht beantwortet sind, auf die Kontaktseite verweisen.",
  "schema": 1,
- "stand": "2026-12-10",
+ "stand": "2026-12-11",
  "entwurf": false,
  "verein": {
   "name": "Tanzsportclub Synchron Chemnitz e.V.",
@@ -176,25 +176,25 @@
   "outlook": "https://outlook.live.com/calendar/0/addfromweb?url=https%3A%2F%2Fwww.tsc-synchron.de%2Ftermine%2Fabo.ics&name=TSC%20Synchron%20Chemnitz%20%E2%80%93%20Termine"
  },
  "tanzpuls": {
-  "stand": "2026-12-10",
+  "stand": "2026-12-11",
   "art": "ki",
-  "schlagzeile": "Deutscher Meistertitel Hauptgruppe S Standard geht nach Dresden",
+  "schlagzeile": "Dresdner Paar holt DM-Titel in der Hauptgruppe S Standard",
   "meldungen": [
    {
-    "text": "Bei der Deutschen Meisterschaft der Hauptgruppe S Standard am 31.10.2026 in Wetzlar siegten Yahor Boldysh und Irina Averina vom TSC Excelsior Dresden. Damit geht der Titel nach Sachsen.",
+    "text": "Yahor Boldysh und Irina Averina vom TSC Excelsior Dresden sind Deutsche Meister der Hauptgruppe S Standard. Die Meisterschaft fand am 31.10.2026 in Wetzlar statt.",
     "links": [
      "https://www.tanzsport.de/files/tanzsport/ergebnisse/2026/dm_hgrsstd/index.htm"
     ]
    },
    {
-    "text": "Am 07.11.2026 wurden in Nürnberg die Deutschen Meister der Formationen ermittelt: In Latein gewann Grün-Gold-Club Bremen A, in Standard der Braunschweiger TSC A.",
+    "text": "Bei den Deutschen Meisterschaften der Formationen am 07.11.2026 in Nürnberg siegten in Latein Grün-Gold-Club Bremen A und in Standard Braunschweiger TSC A.",
     "links": [
      "https://www.tanzsport.de/files/tanzsport/ergebnisse/2026/dm_formlat/index.htm",
      "https://www.tanzsport.de/files/tanzsport/ergebnisse/2026/dm_formstd/index.htm"
     ]
    },
    {
-    "text": "Bei der WDSF-Weltmeisterschaft Latein Senioren III in Salou (Spanien) mit 89 Paaren aus 19 Ländern wurden Anatoliy Shvarts und Tatiana Keegan aus den USA Weltmeister. Sie gewannen im Finale jeden Tanz.",
+    "text": "Bei der WDSF-Weltmeisterschaft Latein Senior III in Salou (Spanien) traten 89 Paare aus 19 Ländern an. Anatoliy Shvarts und Tatiana Keegan aus den USA gewannen den Titel mit Siegen in allen Tänzen des Finales.",
     "links": [
      "https://www.worlddancesport.org/News/2026-wdsf-world-championships-salou-minsk-recap-3983"
     ]
@@ -203,7 +203,7 @@
   "seite": "https://www.tsc-synchron.de/tanzwelt/#puls"
  },
  "ergebnisse": {
-  "stand": "2026-12-10",
+  "stand": "2026-12-11",
   "dtv": [
    {
     "datum": "2026-11-07",
