@@ -1,7 +1,7 @@
 {
  "_info": "Öffentliche Vereinsauskunft des TSC Synchron Chemnitz e.V. für Chat-Agenten. Maßgeblich ist die Website; bei Fragen, die hier nicht beantwortet sind, auf die Kontaktseite verweisen.",
  "schema": 1,
- "stand": "2026-12-13",
+ "stand": "2026-12-14",
  "entwurf": false,
  "verein": {
   "name": "Tanzsportclub Synchron Chemnitz e.V.",
@@ -176,34 +176,34 @@
   "outlook": "https://outlook.live.com/calendar/0/addfromweb?url=https%3A%2F%2Fwww.tsc-synchron.de%2Ftermine%2Fabo.ics&name=TSC%20Synchron%20Chemnitz%20%E2%80%93%20Termine"
  },
  "tanzpuls": {
-  "stand": "2026-12-13",
+  "stand": "2026-12-14",
   "art": "ki",
-  "schlagzeile": "DM-Titel Standard für Dresdner Paar, Formationstitel nach Bremen und Braunschweig",
+  "schlagzeile": "Spanische Premiere beim GrandSlam Final in Shanghai, Dresdner Paar ist Deutscher Meister",
   "meldungen": [
    {
-    "text": "Bei der Deutschen Meisterschaft der Hauptgruppe S Standard am 31.10.2026 in Wetzlar siegten Yahor Boldysh und Irina Averina vom TSC Excelsior Dresden. Damit geht der Titel nach Sachsen.",
+    "text": "Beim WDSF GrandSlam Final am 12. und 13. Dezember in Shanghai gewannen Guillem Pascual und Diandra Aniela Illes aus Spanien den Titel in Latein. Sie sind das erste spanische Paar, das ein GrandSlam Final gewonnen hat.",
+    "links": [
+     "https://www.worlddancesport.org/News/2026-wdsf-grandslam-finals-shanghai-results-recap-3987"
+    ]
+   },
+   {
+    "text": "Yahor Boldysh und Irina Averina vom TSC Excelsior Dresden sind Deutsche Meister der Hauptgruppe S Standard. Die Meisterschaft fand am 31.10.2026 in Wetzlar statt.",
     "links": [
      "https://www.tanzsport.de/files/tanzsport/ergebnisse/2026/dm_hgrsstd/index.htm"
     ]
    },
    {
-    "text": "Die Deutschen Meisterschaften der Formationen fanden am 07.11.2026 in Nürnberg statt. In Latein gewann der Grün-Gold-Club Bremen A, in Standard der Braunschweiger TSC A.",
+    "text": "Bei den Deutschen Meisterschaften der Formationen am 07.11.2026 in Nürnberg siegte in Latein das A-Team des Grün-Gold-Clubs Bremen, in Standard das A-Team des Braunschweiger TSC.",
     "links": [
      "https://www.tanzsport.de/files/tanzsport/ergebnisse/2026/dm_formlat/index.htm",
      "https://www.tanzsport.de/files/tanzsport/ergebnisse/2026/dm_formstd/index.htm"
-    ]
-   },
-   {
-    "text": "Bei der WDSF-Weltmeisterschaft Latein Senior III Anfang Dezember im spanischen Salou wurden Anatoliy Shvarts und Tatiana Keegan aus den USA Weltmeister. Im Finale gewannen sie jeden Tanz.",
-    "links": [
-     "https://www.worlddancesport.org/News/2026-wdsf-world-championships-salou-minsk-recap-3983"
     ]
    }
   ],
   "seite": "https://www.tsc-synchron.de/tanzwelt/#puls"
  },
  "ergebnisse": {
-  "stand": "2026-12-13",
+  "stand": "2026-12-14",
   "dtv": [
    {
     "datum": "2026-11-07",
@@ -276,6 +276,11 @@
   ],
   "wdsf": [
    {
+    "datum": "2026-12-14",
+    "titel": "Historic Triumphs and Unbeaten Dominance Mark the 2026 WDSF GrandSlam Final in Shanghai",
+    "url": "https://www.worlddancesport.org/News/2026-wdsf-grandslam-finals-shanghai-results-recap-3987"
+   },
+   {
     "datum": "2026-12-07",
     "titel": "From the Spanish Coast to the Belarusian Capital: Salou and Minsk hosting WDSF World Championships",
     "url": "https://www.worlddancesport.org/News/2026-wdsf-world-championships-salou-minsk-recap-3983"
@@ -289,11 +294,6 @@
     "datum": "2026-11-23",
     "titel": "Curtain Falls in Calvià: Charles-Guillaume Schmitt and Elena Salikhova Claim PD Latin World Crown on a Thrilling Sunday Finale",
     "url": "https://www.worlddancesport.org/News/schmitt-salikhova-win-wdsf-pd-latin-world-championship-calvia-2026-3972"
-   },
-   {
-    "datum": "2026-11-22",
-    "titel": "Historic Triumph in Calvià: Guillem Pascual and Illes-Diandra Aniella Crowned World Champions on Home Soil",
-    "url": "https://www.worlddancesport.org/News/pascual-illes-win-wdsf-world-championship-latin-adult-calvia-2026-3971"
    }
   ],
   "seite": "https://www.tsc-synchron.de/tanzwelt/#ergebnisse"
