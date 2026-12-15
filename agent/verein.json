@@ -1,7 +1,7 @@
 {
  "_info": "Öffentliche Vereinsauskunft des TSC Synchron Chemnitz e.V. für Chat-Agenten. Maßgeblich ist die Website; bei Fragen, die hier nicht beantwortet sind, auf die Kontaktseite verweisen.",
  "schema": 1,
- "stand": "2026-12-14",
+ "stand": "2026-12-16",
  "entwurf": false,
  "verein": {
   "name": "Tanzsportclub Synchron Chemnitz e.V.",
@@ -176,24 +176,25 @@
   "outlook": "https://outlook.live.com/calendar/0/addfromweb?url=https%3A%2F%2Fwww.tsc-synchron.de%2Ftermine%2Fabo.ics&name=TSC%20Synchron%20Chemnitz%20%E2%80%93%20Termine"
  },
  "tanzpuls": {
-  "stand": "2026-12-14",
+  "stand": "2026-12-16",
   "art": "ki",
-  "schlagzeile": "Spanische Premiere beim GrandSlam Final in Shanghai, Dresdner Paar ist Deutscher Meister",
+  "schlagzeile": "Spanischer Premierensieg in Shanghai, Dresdner Paar Deutscher Meister",
   "meldungen": [
    {
-    "text": "Beim WDSF GrandSlam Final am 12. und 13. Dezember in Shanghai gewannen Guillem Pascual und Diandra Aniela Illes aus Spanien den Titel in Latein. Sie sind das erste spanische Paar, das ein GrandSlam Final gewonnen hat.",
+    "text": "Beim WDSF GrandSlam Final am 12. und 13. Dezember in Shanghai gewannen Guillem Pascual und Diandra Aniela Illes (Spanien) Latein – als erstes spanisches Paar überhaupt. Im November wurden sie in Calvià Weltmeister.",
     "links": [
-     "https://www.worlddancesport.org/News/2026-wdsf-grandslam-finals-shanghai-results-recap-3987"
+     "https://www.worlddancesport.org/News/2026-wdsf-grandslam-finals-shanghai-results-recap-3987",
+     "https://www.worlddancesport.org/News/schmitt-salikhova-win-wdsf-pd-latin-world-championship-calvia-2026-3972"
     ]
    },
    {
-    "text": "Yahor Boldysh und Irina Averina vom TSC Excelsior Dresden sind Deutsche Meister der Hauptgruppe S Standard. Die Meisterschaft fand am 31.10.2026 in Wetzlar statt.",
+    "text": "Yahor Boldysh und Irina Averina vom TSC Excelsior Dresden sind Deutsche Meister der Hauptgruppe S Standard. Der Titel wurde am 31. Oktober in Wetzlar vergeben.",
     "links": [
      "https://www.tanzsport.de/files/tanzsport/ergebnisse/2026/dm_hgrsstd/index.htm"
     ]
    },
    {
-    "text": "Bei den Deutschen Meisterschaften der Formationen am 07.11.2026 in Nürnberg siegte in Latein das A-Team des Grün-Gold-Clubs Bremen, in Standard das A-Team des Braunschweiger TSC.",
+    "text": "Bei den Deutschen Meisterschaften der Formationen am 7. November in Nürnberg siegten der Grün-Gold-Club Bremen A in Latein und der Braunschweiger TSC A in Standard.",
     "links": [
      "https://www.tanzsport.de/files/tanzsport/ergebnisse/2026/dm_formlat/index.htm",
      "https://www.tanzsport.de/files/tanzsport/ergebnisse/2026/dm_formstd/index.htm"
@@ -203,7 +204,7 @@
   "seite": "https://www.tsc-synchron.de/tanzwelt/#puls"
  },
  "ergebnisse": {
-  "stand": "2026-12-14",
+  "stand": "2026-12-16",
   "dtv": [
    {
     "datum": "2026-11-07",
