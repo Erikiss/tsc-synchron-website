@@ -1,7 +1,7 @@
 {
  "_info": "Öffentliche Vereinsauskunft des TSC Synchron Chemnitz e.V. für Chat-Agenten. Maßgeblich ist die Website; bei Fragen, die hier nicht beantwortet sind, auf die Kontaktseite verweisen.",
  "schema": 1,
- "stand": "2026-12-19",
+ "stand": "2026-12-20",
  "entwurf": false,
  "verein": {
   "name": "Tanzsportclub Synchron Chemnitz e.V.",
@@ -164,24 +164,24 @@
   "outlook": "https://outlook.live.com/calendar/0/addfromweb?url=https%3A%2F%2Fwww.tsc-synchron.de%2Ftermine%2Fabo.ics&name=TSC%20Synchron%20Chemnitz%20%E2%80%93%20Termine"
  },
  "tanzpuls": {
-  "stand": "2026-12-19",
+  "stand": "2026-12-20",
   "art": "ki",
-  "schlagzeile": "Spanischer Premierensieg beim GrandSlam-Finale, DM-Titel für Dresdner Standardpaar",
+  "schlagzeile": "Spanischer Premierensieg in Shanghai, WM-Titel in Salou und DM-Titel für Dresden",
   "meldungen": [
    {
-    "text": "Beim WDSF-GrandSlam-Finale am 12. und 13. Dezember in Shanghai gewannen Guillem Pascual und Diandra Aniela Illes (Spanien) in Latein. Sie sind das erste spanische Paar mit einem Sieg bei einem GrandSlam-Finale.",
+    "text": "Guillem Pascual und Diandra Aniela Illes aus Spanien gewannen am 12. Dezember in Shanghai das WDSF GrandSlam Final Latein. Laut WDSF sind sie das erste spanische Paar, das ein GrandSlam Final gewonnen hat.",
     "links": [
      "https://www.worlddancesport.org/News/2026-wdsf-grandslam-finals-shanghai-results-recap-3987"
     ]
    },
    {
-    "text": "Bei der WDSF-Weltmeisterschaft Latein Senioren III in Salou mit 89 Paaren aus 19 Ländern wurden Anatoliy Shvarts und Tatiana Keegan (USA) Weltmeister. Im Finale gewannen sie jeden Tanz.",
+    "text": "Bei der WDSF-Weltmeisterschaft Latein Senioren III in Salou wurden Anatoliy Shvarts und Tatiana Keegan aus den USA Weltmeister. Laut WDSF gewannen sie im Finale jeden Tanz.",
     "links": [
      "https://www.worlddancesport.org/News/2026-wdsf-world-championships-salou-minsk-recap-3983"
     ]
    },
    {
-    "text": "Erfolg für Sachsen: Bei der Deutschen Meisterschaft Hauptgruppe S Standard am 31.10. in Wetzlar siegten Yahor Boldysh und Irina Averina vom TSC Excelsior Dresden.",
+    "text": "Erfolg für Sachsen: Bei der Deutschen Meisterschaft Hauptgruppe S Standard am 31.10.2026 in Wetzlar siegten Yahor Boldysh und Irina Averina vom TSC Excelsior Dresden.",
     "links": [
      "https://www.tanzsport.de/files/tanzsport/ergebnisse/2026/dm_hgrsstd/index.htm"
     ]
@@ -190,7 +190,7 @@
   "seite": "https://www.tsc-synchron.de/tanzwelt/#puls"
  },
  "ergebnisse": {
-  "stand": "2026-12-19",
+  "stand": "2026-12-20",
   "dtv": [
    {
     "datum": "2026-11-07",
