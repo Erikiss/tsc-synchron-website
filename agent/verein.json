@@ -1,7 +1,7 @@
 {
  "_info": "Öffentliche Vereinsauskunft des TSC Synchron Chemnitz e.V. für Chat-Agenten. Maßgeblich ist die Website; bei Fragen, die hier nicht beantwortet sind, auf die Kontaktseite verweisen.",
  "schema": 1,
- "stand": "2026-12-22",
+ "stand": "2026-12-23",
  "entwurf": false,
  "verein": {
   "name": "Tanzsportclub Synchron Chemnitz e.V.",
@@ -164,25 +164,24 @@
   "outlook": "https://outlook.live.com/calendar/0/addfromweb?url=https%3A%2F%2Fwww.tsc-synchron.de%2Ftermine%2Fabo.ics&name=TSC%20Synchron%20Chemnitz%20%E2%80%93%20Termine"
  },
  "tanzpuls": {
-  "stand": "2026-12-22",
+  "stand": "2026-12-23",
   "art": "ki",
-  "schlagzeile": "Spanischer Premierensieg in Shanghai und ein Dresdner Meistertitel im Standard",
+  "schlagzeile": "Spaniens erster Grand-Slam-Sieg, Dresdner Meistertitel und Grün-Gold auf WM-Bühne",
   "meldungen": [
    {
-    "text": "Beim WDSF-GrandSlam-Finale in Shanghai siegten Guillem Pascual und Diandra Aniela Illes (Spanien) in Latein, als erstes spanisches Paar überhaupt. Im November wurden sie in Calvià Weltmeister Latein der Erwachsenen.",
+    "text": "Beim WDSF GrandSlam Final am 12. und 13. Dezember in Shanghai gewannen Guillem Pascual und Diandra Aniela Illes den Lateintitel. Sie sind das erste spanische Paar, das ein GrandSlam Final gewonnen hat.",
     "links": [
-     "https://www.worlddancesport.org/News/2026-wdsf-grandslam-finals-shanghai-results-recap-3987",
-     "https://www.worlddancesport.org/News/schmitt-salikhova-win-wdsf-pd-latin-world-championship-calvia-2026-3972"
+     "https://www.worlddancesport.org/News/2026-wdsf-grandslam-finals-shanghai-results-recap-3987"
     ]
    },
    {
-    "text": "Yahor Boldysh und Irina Averina vom TSC Excelsior Dresden sind Deutsche Meister der Hauptgruppe S Standard. Den Titel holten sie am 31. Oktober in Wetzlar, ein schöner Erfolg für Sachsen.",
+    "text": "Yahor Boldysh und Irina Averina vom TSC Excelsior Dresden sind Deutsche Meister der Hauptgruppe S Standard. Den Titel holten sie am 31. Oktober in Wetzlar, ein Erfolg für Sachsen.",
     "links": [
      "https://www.tanzsport.de/files/tanzsport/ergebnisse/2026/dm_hgrsstd/index.htm"
     ]
    },
    {
-    "text": "Der Grün-Gold-Club Bremen A gewann am 7. November in Nürnberg die Deutsche Meisterschaft der Formationen Latein. Ein neues WDSF-Video zeigt den Auftritt des Vereins bei der WM Formation Latein 2026.",
+    "text": "Der Grün-Gold-Club Bremen, am 7. November in Nürnberg Deutscher Meister der Lateinformationen, steht im Mittelpunkt eines neuen WDSF-Videos zur WM Formationen Latein 2026, das laut Titel seinen Sieg erklärt.",
     "links": [
      "https://www.tanzsport.de/files/tanzsport/ergebnisse/2026/dm_formlat/index.htm",
      "https://www.youtube.com/watch?v=tq4LNoV0gfs"
@@ -192,7 +191,7 @@
   "seite": "https://www.tsc-synchron.de/tanzwelt/#puls"
  },
  "ergebnisse": {
-  "stand": "2026-12-22",
+  "stand": "2026-12-23",
   "dtv": [
    {
     "datum": "2026-11-07",
@@ -265,6 +264,11 @@
   ],
   "wdsf": [
    {
+    "datum": "2026-12-21",
+    "titel": "Two continents and One Unforgettable Rhythm: WDSF World Championships and Asian Championship in Ninh Binh and Bremen",
+    "url": "https://www.worlddancesport.org/News/2026-wdsf-world-asian-championships-recap-ninh-binh-bremen-3996"
+   },
+   {
     "datum": "2026-12-14",
     "titel": "Historic Triumphs and Unbeaten Dominance Mark the 2026 WDSF GrandSlam Final in Shanghai",
     "url": "https://www.worlddancesport.org/News/2026-wdsf-grandslam-finals-shanghai-results-recap-3987"
@@ -278,11 +282,6 @@
     "datum": "2026-12-01",
     "titel": "Two Historic Cities, One Global Stage: World Championships in Sarajevo and Guadalajara",
     "url": "https://www.worlddancesport.org/News/two-historic-cities-world-championships-sarajevo-guadalajara-3977"
-   },
-   {
-    "datum": "2026-11-23",
-    "titel": "Curtain Falls in Calvià: Charles-Guillaume Schmitt and Elena Salikhova Claim PD Latin World Crown on a Thrilling Sunday Finale",
-    "url": "https://www.worlddancesport.org/News/schmitt-salikhova-win-wdsf-pd-latin-world-championship-calvia-2026-3972"
    }
   ],
   "seite": "https://www.tsc-synchron.de/tanzwelt/#ergebnisse"
