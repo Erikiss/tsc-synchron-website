@@ -1,7 +1,7 @@
 {
  "_info": "Öffentliche Vereinsauskunft des TSC Synchron Chemnitz e.V. für Chat-Agenten. Maßgeblich ist die Website; bei Fragen, die hier nicht beantwortet sind, auf die Kontaktseite verweisen.",
  "schema": 1,
- "stand": "2026-12-24",
+ "stand": "2026-12-25",
  "entwurf": false,
  "verein": {
   "name": "Tanzsportclub Synchron Chemnitz e.V.",
@@ -164,34 +164,33 @@
   "outlook": "https://outlook.live.com/calendar/0/addfromweb?url=https%3A%2F%2Fwww.tsc-synchron.de%2Ftermine%2Fabo.ics&name=TSC%20Synchron%20Chemnitz%20%E2%80%93%20Termine"
  },
  "tanzpuls": {
-  "stand": "2026-12-24",
+  "stand": "2026-12-25",
   "art": "ki",
-  "schlagzeile": "Deutsche Meister aus Dresden, erster spanischer Sieg beim GrandSlam Final",
+  "schlagzeile": "GrandSlam-Finale in Shanghai: Erstmals Sieg für ein spanisches Paar in Latein",
   "meldungen": [
    {
-    "text": "Beim WDSF GrandSlam Final am 12. und 13. Dezember in Shanghai gewannen Guillem Pascual und Diandra Aniela Illes den Titel in Latein. Sie sind das erste spanische Paar, das ein GrandSlam Final gewonnen hat.",
+    "text": "Beim WDSF GrandSlam Final am 12. und 13. Dezember in Shanghai gewannen Guillem Pascual und Diandra Aniela Illes (Spanien) die Lateinwertung. Sie sind das erste spanische Paar, das ein GrandSlam Final gewonnen hat.",
     "links": [
      "https://www.worlddancesport.org/News/2026-wdsf-grandslam-finals-shanghai-results-recap-3987"
     ]
    },
    {
-    "text": "Deutsche Meister der Hauptgruppe S Standard sind Yahor Boldysh und Irina Averina vom TSC Excelsior Dresden. Die Meisterschaft fand am 31. Oktober in Wetzlar statt.",
+    "text": "Ninh Binh in Vietnam und Bremen waren Mitte Dezember Gastgeber von WDSF-Welt- und Asienmeisterschaften. In Vietnam standen unter anderem die WM Show Dance Latin Adult und die Asienmeisterschaft Latin Senior II auf dem Programm.",
     "links": [
-     "https://www.tanzsport.de/files/tanzsport/ergebnisse/2026/dm_hgrsstd/index.htm"
+     "https://www.worlddancesport.org/News/2026-wdsf-world-asian-championships-recap-ninh-binh-bremen-3996"
     ]
    },
    {
-    "text": "Bei den Deutschen Meisterschaften der Formationen am 7. November in Nürnberg siegten in Latein der Grün-Gold-Club Bremen A und in Standard der Braunschweiger TSC A.",
+    "text": "Bei der Deutschen Meisterschaft Hauptgruppe S Standard am 31. Oktober in Wetzlar siegten Yahor Boldysh und Irina Averina vom TSC Excelsior Dresden. Damit ging der Titel nach Sachsen.",
     "links": [
-     "https://www.tanzsport.de/files/tanzsport/ergebnisse/2026/dm_formlat/index.htm",
-     "https://www.tanzsport.de/files/tanzsport/ergebnisse/2026/dm_formstd/index.htm"
+     "https://www.tanzsport.de/files/tanzsport/ergebnisse/2026/dm_hgrsstd/index.htm"
     ]
    }
   ],
   "seite": "https://www.tsc-synchron.de/tanzwelt/#puls"
  },
  "ergebnisse": {
-  "stand": "2026-12-24",
+  "stand": "2026-12-25",
   "dtv": [
    {
     "datum": "2026-11-07",
