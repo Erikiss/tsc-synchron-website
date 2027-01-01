@@ -1,7 +1,7 @@
 {
  "_info": "Öffentliche Vereinsauskunft des TSC Synchron Chemnitz e.V. für Chat-Agenten. Maßgeblich ist die Website; bei Fragen, die hier nicht beantwortet sind, auf die Kontaktseite verweisen.",
  "schema": 1,
- "stand": "2026-12-31",
+ "stand": "2027-01-01",
  "entwurf": false,
  "verein": {
   "name": "Tanzsportclub Synchron Chemnitz e.V.",
@@ -164,24 +164,24 @@
   "outlook": "https://outlook.live.com/calendar/0/addfromweb?url=https%3A%2F%2Fwww.tsc-synchron.de%2Ftermine%2Fabo.ics&name=TSC%20Synchron%20Chemnitz%20%E2%80%93%20Termine"
  },
  "tanzpuls": {
-  "stand": "2026-12-31",
+  "stand": "2027-01-01",
   "art": "ki",
-  "schlagzeile": "Deutscher Meistertitel nach Dresden, erster spanischer GrandSlam-Sieg in Shanghai",
+  "schlagzeile": "Deutscher Meistertitel für Dresden, Premiere für Spanien beim GrandSlam Final",
   "meldungen": [
    {
-    "text": "Beim WDSF GrandSlam Finale am 12. und 13. Dezember 2026 in Shanghai gewannen Guillem Pascual und Diandra Aniela Illes (Spanien) in Latein. Sie sind das erste spanische Paar, das ein GrandSlam Finale gewonnen hat.",
-    "links": [
-     "https://www.worlddancesport.org/News/2026-wdsf-grandslam-finals-shanghai-results-recap-3987"
-    ]
-   },
-   {
-    "text": "Yahor Boldysh und Irina Averina vom TSC Excelsior Dresden gewannen am 31.10.2026 in Wetzlar die Deutsche Meisterschaft der Hauptgruppe S Standard – ein Titel für Sachsen.",
+    "text": "Yahor Boldysh und Irina Averina vom TSC Excelsior Dresden haben am 31.10.2026 in Wetzlar die Deutsche Meisterschaft der Hauptgruppe S Standard gewonnen.",
     "links": [
      "https://www.tanzsport.de/files/tanzsport/ergebnisse/2026/dm_hgrsstd/index.htm"
     ]
    },
    {
-    "text": "Bei den Deutschen Meisterschaften der Formationen am 07.11.2026 in Nürnberg siegte in Latein der Grün-Gold-Club Bremen A, in Standard der Braunschweiger TSC A.",
+    "text": "Beim WDSF GrandSlam Final am 12. und 13. Dezember 2026 in Shanghai gewannen Guillem Pascual und Diandra Aniela Illes aus Spanien in Latein. Sie sind das erste spanische Paar mit einem GrandSlam-Final-Sieg.",
+    "links": [
+     "https://www.worlddancesport.org/News/2026-wdsf-grandslam-finals-shanghai-results-recap-3987"
+    ]
+   },
+   {
+    "text": "Bei den Deutschen Meisterschaften der Formationen am 07.11.2026 in Nürnberg siegten der Grün-Gold-Club Bremen A in Latein und der Braunschweiger TSC A in Standard.",
     "links": [
      "https://www.tanzsport.de/files/tanzsport/ergebnisse/2026/dm_formlat/index.htm",
      "https://www.tanzsport.de/files/tanzsport/ergebnisse/2026/dm_formstd/index.htm"
@@ -191,7 +191,7 @@
   "seite": "https://www.tsc-synchron.de/tanzwelt/#puls"
  },
  "ergebnisse": {
-  "stand": "2026-12-31",
+  "stand": "2027-01-01",
   "dtv": [
    {
     "datum": "2026-11-07",
